@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cybercat.au/</loc>
     <lastmod>2026-11-17</lastmod>
@@ -102,5 +102,15 @@
     <image:image>
       <image:loc>https://cybercat.au/assets/img/openssl-media-wall-1200.webp</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://cybercat.au/digital-wellness-rituals.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://cybercat.au/assets/ritual-nama-fiji-arrival-poster.jpg</video:thumbnail_loc>
+      <video:title>NAMA Fiji Arrival Ritual (preview)</video:title>
+      <video:description>A preview of the 90-second Arrival Ritual created for NAMA Fiji.</video:description>
+      <video:content_loc>https://cybercat.au/assets/ritual-nama-fiji-arrival.mp4</video:content_loc>
+    </video:video>
   </url>
 </urlset>
