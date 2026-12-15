@@ -532,3 +532,11 @@ video::cue{font-size:var(--fs-body);line-height:1.35;background:rgba(28,18,48,.8
 .team-grid{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:1000px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.team-grid{grid-template-columns:1fr}}
 p,li,figcaption,dd,blockquote{text-wrap:pretty}
 h1,h2,h3,h4{text-wrap:pretty}
+.team-head{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.team-card-photo .team-head .team-photo{width:96px;height:96px;flex:0 0 96px;aspect-ratio:1/1;border-radius:50%;object-fit:cover;object-position:center 20%;box-shadow:0 2px 8px rgba(63,29,107,.15)}
+.team-head h3{margin:0}
+.team-head .team-role{margin:4px 0 0!important;line-height:1.35}
+.team-card-photo .card-body ul{margin:8px 0 0}
+.team-card-photo .card-body li{margin:2px 0}
+.gallery-wide{grid-template-columns:1fr}
+.gallery-wide{max-width:780px}.gallery-wide .photo img{aspect-ratio:1200/587;height:auto;object-fit:cover}
